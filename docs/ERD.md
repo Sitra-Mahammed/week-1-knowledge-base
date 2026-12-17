@@ -1,5 +1,6 @@
 # Knowledge Base ERD
 
+```mermaid
 erDiagram
     users ||--o{ documents : creates
     categories ||--o{ documents : contains
